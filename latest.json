@@ -1,0 +1,7 @@
+{
+  "version": "1.8.0",
+  "package": "Grideon-Update-1.8.0.dhub",
+  "electron": 45,
+  "page": "https://github.com/Alleyoop-Design/grideon/releases",
+  "notes": "Cada proyecto ahora es una página con portada, datos desplegables y una hoja estilo Notion con subpáginas, comandos \"/\", formato e índice."
+}
