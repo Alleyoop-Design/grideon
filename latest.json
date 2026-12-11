@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "package": "Grideon-Update-1.8.0.dhub",
+  "version": "1.9.0",
+  "package": "Grideon-Update-1.9.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon/releases",
-  "notes": "Cada proyecto ahora es una página con portada, datos desplegables y una hoja estilo Notion con subpáginas, comandos \"/\", formato e índice."
+  "notes": "Imágenes con tamaño y recorte en la hoja, Galería de bocetos, renglones y ancho completo; tablas de la pizarra mejoradas, marcos con medida (A4, A3, Instagram, pantalla, cm), recortar/quitar fondo/copiar imágenes, pizarras favoritas y encabezados a la altura del logo."
 }
