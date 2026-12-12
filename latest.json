@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
-  "package": "Grideon-Update-1.11.0.dhub",
+  "version": "1.12.0",
+  "package": "Grideon-Update-1.12.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Saludos que cambian con la hora, botón flotante, app Tipografías y paletas, casillas múltiples en tablas, recuadro libre en la hoja, calculadora con costos ocultables y vista 3D."
+  "notes": "Sincronización con Google Drive: conectá tu cuenta en Ajustes y tus proyectos, pizarras e imágenes quedan listos para Grideon del celular."
 }
