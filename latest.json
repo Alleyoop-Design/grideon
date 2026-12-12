@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "package": "Grideon-Update-1.10.0.dhub",
+  "version": "1.11.0",
+  "package": "Grideon-Update-1.11.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Bienvenida nueva, recorrido guiado de 8 pasos (se vuelve a ver desde Ajustes), inicio vacío para instalaciones nuevas."
+  "notes": "Saludos que cambian con la hora, botón flotante, app Tipografías y paletas, casillas múltiples en tablas, recuadro libre en la hoja, calculadora con costos ocultables y vista 3D."
 }
