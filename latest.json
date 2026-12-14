@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
-  "package": "Grideon-Update-1.15.0.dhub",
+  "version": "1.15.1",
+  "package": "Grideon-Update-1.15.1.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Logo al abrir, widgets propios en cada modo, IA más limpia, portadas en la Carpeta y arreglos en la Calculadora 3D y el portapapeles."
+  "notes": "Girar elementos en la pizarra, apps por categoría, QR para instalar en el celular, filtros desplegables en la Carpeta, más colores para las categorías."
 }
