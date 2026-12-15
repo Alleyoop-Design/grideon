@@ -1,7 +1,7 @@
 {
-  "version": "1.16.0",
-  "package": "Grideon-Update-1.16.0.dhub",
+  "version": "1.16.1",
+  "package": "Grideon-Update-1.16.1.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Íconos nuevos dibujados para Grideon y pantalla nueva del Visor 3D."
+  "notes": "Íconos más grandes en la barra y en la galería de Apps."
 }
