@@ -1,7 +1,7 @@
 {
-  "version": "1.16.1",
-  "package": "Grideon-Update-1.16.1.dhub",
+  "version": "1.16.2",
+  "package": "Grideon-Update-1.16.2.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Íconos más grandes en la barra y en la galería de Apps."
+  "notes": "Perfil de prueba en Ajustes: abrí Grideon desde cero sin tocar tus datos ni tu Drive."
 }
