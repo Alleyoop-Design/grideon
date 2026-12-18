@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.5.0",
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Tablet: la interfaz de PC 1.17 con Tareas, capas interactivas, botones del S Pen configurables, botón flotante de favoritas y atrás/adelante."
+  "notes": "Datos personales: contraseñas, documentos, direcciones y certificados cifrados, con desbloqueo por huella. Tablet con la interfaz de PC 1.18."
 }
