@@ -1,7 +1,7 @@
 {
-  "version": "1.16.2",
-  "package": "Grideon-Update-1.16.2.dhub",
+  "version": "1.17.0",
+  "package": "Grideon-Update-1.17.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Perfil de prueba en Ajustes: abrí Grideon desde cero sin tocar tus datos ni tu Drive."
+  "notes": "App Tareas, capas interactivas en la pizarra, botón flotante de favoritas, botones del lápiz configurables, atrás/adelante arriba y barra lateral centrada."
 }
