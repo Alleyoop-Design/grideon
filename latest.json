@@ -1,7 +1,7 @@
 {
-  "version": "1.17.0",
-  "package": "Grideon-Update-1.17.0.dhub",
+  "version": "1.18.0",
+  "package": "Grideon-Update-1.18.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "App Tareas, capas interactivas en la pizarra, botón flotante de favoritas, botones del lápiz configurables, atrás/adelante arriba y barra lateral centrada."
+  "notes": "Datos personales cifrados, widgets de Tareas, botones de ventana que aparecen al pasar el mouse, pizarra más ordenada, Apps con dos vistas, etiquetas de IA en un botón y Visor con fondo completo."
 }
