@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "zip": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.6.0.zip",
-  "notes": "Desde esta versión el celular se actualiza solo, sin reinstalar. Presupuestos desde la calculadora, filtros y orden en Proyectos, Clientes e IA, buscador de pizarras, visor 3D nuevo con color por pieza, tus tipografías y la foto de tu cuenta."
+  "zip": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.6.1.zip",
+  "notes": "Se actualiza sin reinstalar. Tablet con la interfaz de PC 1.20 (lápices, gomas y balde de pintura, menú + configurable, fijos mensuales) y las pinturas de la pizarra también se ven en el celular."
 }

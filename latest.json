@@ -1,7 +1,7 @@
 {
-  "version": "1.19.0",
-  "package": "Grideon-Update-1.19.0.dhub",
+  "version": "1.20.0",
+  "package": "Grideon-Update-1.20.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Barra lateral más angosta y que entra en pantallas bajas, corrector incluido, teclas 1-9/0/Tab en el botón flotante, minimapa y redimensionar varios en la pizarra, tarjetas de carpeta, 3MF por piezas con color, panel de secado de filamentos y tipografías sincronizadas."
+  "notes": "Barra lateral fija y centrada (6 favoritas), botón flotante con la barra espaciadora, lápices con grosor, goma, goma inteligente y balde de pintura, menú + configurable, tarjetas de carpeta simples, fijos mensuales en Finanzas, orden en Apps por categoría y Filamentos más compacto."
 }
