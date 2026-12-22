@@ -1,7 +1,7 @@
 {
-  "version": "1.18.0",
-  "package": "Grideon-Update-1.18.0.dhub",
+  "version": "1.19.0",
+  "package": "Grideon-Update-1.19.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Datos personales cifrados, widgets de Tareas, botones de ventana que aparecen al pasar el mouse, pizarra más ordenada, Apps con dos vistas, etiquetas de IA en un botón y Visor con fondo completo."
+  "notes": "Barra lateral más angosta y que entra en pantallas bajas, corrector incluido, teclas 1-9/0/Tab en el botón flotante, minimapa y redimensionar varios en la pizarra, tarjetas de carpeta, 3MF por piezas con color, panel de secado de filamentos y tipografías sincronizadas."
 }

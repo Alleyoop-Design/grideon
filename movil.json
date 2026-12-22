@@ -1,5 +1,7 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
+  "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Datos personales: contraseñas, documentos, direcciones y certificados cifrados, con desbloqueo por huella. Tablet con la interfaz de PC 1.18."
+  "zip": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.6.0.zip",
+  "notes": "Desde esta versión el celular se actualiza solo, sin reinstalar. Presupuestos desde la calculadora, filtros y orden en Proyectos, Clientes e IA, buscador de pizarras, visor 3D nuevo con color por pieza, tus tipografías y la foto de tu cuenta."
 }
