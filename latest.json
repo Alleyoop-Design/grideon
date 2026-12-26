@@ -1,7 +1,7 @@
 {
-  "version": "1.20.0",
-  "package": "Grideon-Update-1.20.0.dhub",
+  "version": "1.21.0",
+  "package": "Grideon-Update-1.21.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Barra lateral fija y centrada (6 favoritas), botón flotante con la barra espaciadora, lápices con grosor, goma, goma inteligente y balde de pintura, menú + configurable, tarjetas de carpeta simples, fijos mensuales en Finanzas, orden en Apps por categoría y Filamentos más compacto."
+  "notes": "Portapapeles arreglado, corrector nuevo que corrige al escribir, flechas en las tablas y sin espacios vacíos, notas que se ven completas con un botón, vistas del Visor 3D con cubitos, materiales con íconos y menú de la izquierda sin Contraer."
 }
