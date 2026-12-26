@@ -1,7 +1,8 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "zip": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.0.zip",
-  "notes": "En la pizarra: grosor del lápiz, goma por tamaño, goma inteligente y un solo círculo de color con muchas opciones. En el Visor 3D, las vistas con cubitos y las isométricas a 45°."
+  "notes": "Arregla la actualización desde la app. En la pizarra: grosor del lápiz, goma por tamaño, goma inteligente y un solo círculo de color con muchas opciones. En el Visor 3D, las vistas con cubitos y las isométricas a 45°.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.1.zip",
+  "sha256": "abf67a5322b33e47ea2d99065a16c1588c697f29048d52f1f7fbb394c4a06207"
 }
