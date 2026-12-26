@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Arregla la actualización desde la app. En la pizarra: grosor del lápiz, goma por tamaño, goma inteligente y un solo círculo de color con muchas opciones. En el Visor 3D, las vistas con cubitos y las isométricas a 45°.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.1.zip",
-  "sha256": "abf67a5322b33e47ea2d99065a16c1588c697f29048d52f1f7fbb394c4a06207"
+  "notes": "En la tablet, Proyectos tiene aspecto nuevo: cada categoría es una carpeta de archivo con marcador, textura e imagen. En el teléfono no cambia nada a la vista: sirve para probar la actualización sin reinstalar.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.2.zip",
+  "sha256": "3c62bdcaf642cefe0139916baabb9b866cbcb603b876d7c3e1e0d659cd647fa9"
 }

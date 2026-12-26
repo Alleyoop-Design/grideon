@@ -1,7 +1,7 @@
 {
-  "version": "1.21.0",
-  "package": "Grideon-Update-1.21.0.dhub",
+  "version": "1.22.0",
+  "package": "Grideon-Update-1.22.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Portapapeles arreglado, corrector nuevo que corrige al escribir, flechas en las tablas y sin espacios vacíos, notas que se ven completas con un botón, vistas del Visor 3D con cubitos, materiales con íconos y menú de la izquierda sin Contraer."
+  "notes": "Proyectos con aspecto nuevo: cada categoría es una carpeta de archivo con marcador, textura de papel e imagen. Se abre desde el marcador con animación y podés cambiar color, textura, borde e imagen, o subir los tuyos."
 }
