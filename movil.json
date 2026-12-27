@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "En la tablet, Proyectos tiene aspecto nuevo: cada categoría es una carpeta de archivo con marcador, textura e imagen. En el teléfono no cambia nada a la vista: sirve para probar la actualización sin reinstalar.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.2.zip",
-  "sha256": "3c62bdcaf642cefe0139916baabb9b866cbcb603b876d7c3e1e0d659cd647fa9"
+  "notes": "En la tablet: carpetas de Proyectos con textura e imagen propia, y en la pizarra las imágenes giradas se agrandan, mueven y recortan como las ves.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.3.zip",
+  "sha256": "a1b44b29676e1492847e9571c513d6e985829291cfcc59fbe8e7007431cf36a3"
 }
