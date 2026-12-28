@@ -1,8 +1,8 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "En la tablet: los botones de Proyectos ahora son marcadores de carpeta (Buscar, vista y Nuevo).",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.4.zip",
-  "sha256": "4e2287ed61b5a11c7fb1d9e7026b1e83a046cb5e8a01e0eb6145d810cb5d676b"
+  "notes": "En la tablet: Galería, Estados y Administrar categorías de Proyectos también son carpetas, y Apps queda arriba de Ajustes.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.5.zip",
+  "sha256": "28aec242609c6d4ad9f1f004babd2ce4beb117fca05dddf438b3b22b4700f0c5"
 }
