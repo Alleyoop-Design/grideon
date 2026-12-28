@@ -1,7 +1,7 @@
 {
-  "version": "1.23.0",
-  "package": "Grideon-Update-1.23.0.dhub",
+  "version": "1.24.0",
+  "package": "Grideon-Update-1.24.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Pizarra: al agrandar, mover, alinear o recortar una imagen girada se usa como referencia la imagen ya girada. Carpetas de Proyectos: la imagen del medio puede venir de tus pizarras, con su giro y su recorte."
+  "notes": "Proyectos: los botones de arriba ahora son marcadores de carpeta, con el gris del menú. Buscar se estira y se vuelve de papel, las vistas están en un solo marcador y Nuevo te deja elegir la carpeta."
 }
