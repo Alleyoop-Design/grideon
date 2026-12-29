@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
-  "native": 6,
+  "version": "0.9.0",
+  "native": 7,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Proyectos con las mismas carpetas que la PC: se asoman al tocar y al bajar, y el marcador las abre. App nueva: Notas, para anotar rápido y mandar a proyectos o pizarras.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.8.0.zip",
-  "sha256": "9a394167f6d746b639f2adabfb8a0787e5e14dae4d61f4b2b525a004ef26032f"
+  "notes": "Widgets para la pantalla del teléfono: Notas y Nota rápida. Notas también está en el Inicio y en la tablet. Esta vez se instala con el APK, arriba de la app que ya tenés.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.9.0.zip",
+  "sha256": "9379ebcb84bb17d7c82f6cc49ec36423f7571aca3d567f3cd03ced74ccb5754c"
 }

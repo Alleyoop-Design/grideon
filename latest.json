@@ -1,7 +1,7 @@
 {
-  "version": "1.25.0",
-  "package": "Grideon-Update-1.25.0.dhub",
+  "version": "1.26.0",
+  "package": "Grideon-Update-1.26.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Proyectos: Galería y Estados ahora también son carpetas con marcadores, igual que el filtro y Administrar categorías. Arreglado: la Galería no dejaba bajar. Apps queda arriba de Ajustes."
+  "notes": "App nueva: Notas, las mismas que en el celular. Se conectan con clientes, proyectos o materias y se envían a proyectos o pizarras. Y un widget Notas para el Inicio."
 }
