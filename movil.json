@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "native": 7,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Widgets para la pantalla del teléfono: Notas y Nota rápida. Notas también está en el Inicio y en la tablet. Esta vez se instala con el APK, arriba de la app que ya tenés.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.9.0.zip",
-  "sha256": "9379ebcb84bb17d7c82f6cc49ec36423f7571aca3d567f3cd03ced74ccb5754c"
+  "notes": "Tarjetas de proyecto nuevas: el círculo muestra el estado y el título las agranda con una nota corta y el cliente. 74 imágenes nuevas para las carpetas, que quedan de fondo al abrirlas.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.10.0.zip",
+  "sha256": "60173b1ff77364a1e60d509cc942f72d575955b3c34dfb7b014b14cc56d73f00"
 }
