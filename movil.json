@@ -1,8 +1,8 @@
 {
-  "version": "0.7.5",
+  "version": "0.8.0",
   "native": 6,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "En la tablet: Galería, Estados y Administrar categorías de Proyectos también son carpetas, y Apps queda arriba de Ajustes.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.7.5.zip",
-  "sha256": "28aec242609c6d4ad9f1f004babd2ce4beb117fca05dddf438b3b22b4700f0c5"
+  "notes": "Proyectos con las mismas carpetas que la PC: se asoman al tocar y al bajar, y el marcador las abre. App nueva: Notas, para anotar rápido y mandar a proyectos o pizarras.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.8.0.zip",
+  "sha256": "9a394167f6d746b639f2adabfb8a0787e5e14dae4d61f4b2b525a004ef26032f"
 }
