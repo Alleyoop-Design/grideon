@@ -1,7 +1,7 @@
 {
-  "version": "1.29.0",
-  "package": "Grideon-Update-1.29.0.dhub",
+  "version": "1.30.0",
+  "package": "Grideon-Update-1.30.0.dhub",
   "electron": 45,
   "page": "https://github.com/Alleyoop-Design/grideon",
-  "notes": "Pizarras con diseño nuevo: favoritas sobre el degradé, portada propia y tarjeta que se agranda. Compartí pizarras y proyectos en un archivo .grideon. Widget Importantes en el Inicio."
+  "notes": "Íconos nuevos para Notas, Tareas, Cuenta, Datos e Impresión 3D. Pizarra: rectángulos con esquinas rectas que no se deforman, y voltear horizontal y verticalmente."
 }

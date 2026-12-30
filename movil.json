@@ -1,8 +1,8 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "native": 7,
   "apk": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/Grideon-movil.apk",
-  "notes": "Pizarras con diseño nuevo: favoritas sobre el degradé, portada propia y tarjeta que se agranda. Compartí pizarras y proyectos en un archivo .grideon. Widget Importantes en el Inicio.",
-  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.11.0.zip",
-  "sha256": "d4fa3f3462f1b4f2dea6bb0b053afa36d3eda3b805994a452724916f124eafff"
+  "notes": "Íconos nuevos para Notas, Datos y Cuenta. En las pizarras se ven los elementos volteados y los rectángulos con esquinas rectas.",
+  "web": "https://raw.githubusercontent.com/Alleyoop-Design/grideon/actualizaciones/movil-web-0.12.0.zip",
+  "sha256": "d7f4132766fe7a9ff24bcc8ea32a7d9424ee96815dc60215265a907cb8dd32c3"
 }
